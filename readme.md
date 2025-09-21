@@ -35,8 +35,8 @@ I’ve worked on mini projects before, but this one is a bit bigger and a lot mo
 Clone this repo:
 
 ```bash
-git clone <repo-url>
-cd <repo-name>
+git clone https://github.com/smrahman-dev/lovelace-voice-assistant.git
+cd lovelace-voice-assistant
 ```
 
 Install dependencies:
@@ -44,6 +44,7 @@ Install dependencies:
 ```bash
 pip install -r requirements.txt  
 ```
+Set your API keys as environment variables (required: OPENROUTER_API_KEY, NEWS_API_KEY)
 
 Windows (Command Prompt):
 
