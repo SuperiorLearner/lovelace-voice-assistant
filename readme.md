@@ -1,11 +1,11 @@
-# Lovelace — AI Voice Assistant
+# Lovelace - AI Voice Assistant
 
 ![Python](https://img.shields.io/badge/Python-3.x-3776AB?logo=python&logoColor=white)
 ![Ada Lovelace](https://img.shields.io/badge/Ada%20Lovelace-9B59B6)
 
 
 
-Meet **Lovelace** — an AI voice assistant I built and named after **Ada Lovelace**.
+Meet **Lovelace** - an AI voice assistant I built and named after **Ada Lovelace**.
 
 I’ve worked on mini projects before, but this one is a bit bigger and a lot more fun. 
 
